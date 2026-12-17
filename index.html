@@ -5,11 +5,16 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Zahoor Ahmed – Software Engineer</title>
 <meta name="description" content="Portfolio of Zahoor Ahmed, Software Engineer.">
+<meta name="theme-color" content="#000000">
+<meta property="og:title" content="Zahoor Ahmed – Software Engineer">
+<meta property="og:description" content="Portfolio of Zahoor Ahmed: projects, experience and skills.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E💻%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{--mono:"Fira Code","Cascadia Code",Consolas,ui-monospace,monospace;--ff:var(--mono);--hw:700;--hls:0;--ls:.04em;--r:12px;
+:root{--mono:"JetBrains Mono","Cascadia Code",Consolas,ui-monospace,monospace;--ff:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",sans-serif;--fh:var(--mono);--hw:700;--hls:0;--ls:.01em;--r:12px;
 --cy:#00d4ff;--bl:#1e6bff;--pu:#a21cf5;--mid:#3b82f6;--gold:#ffc107;
 --bg:#000;--b1:#000;--b2:#0a101b;--hd:rgba(0,0,0,.82);--hbd:rgba(0,212,255,.25);
 --ink:#fff;--txt:#d3dbe6;--mute:#9aa7b8;--card:#0e131b;--bd:#1f2733;--cardsh:none;
@@ -21,7 +26,7 @@
 --shl:rgba(0,212,255,.35);--shb:rgba(0,90,160,.45);--shg:rgba(0,120,80,.35);--shp:rgba(162,28,245,.55);
 --hero:linear-gradient(rgba(0,212,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(0,212,255,.045) 1px,transparent 1px);--hsz:96px 96px,96px 96px;
 color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-:root[data-theme="light"]{--ff:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",sans-serif;--hw:800;--hls:-.03em;--ls:0;--r:18px;
+:root[data-theme="light"]{--fh:var(--ff);--hw:800;--hls:-.03em;--ls:0;--r:18px;
 --cy:#2563eb;--bl:#7c3aed;--pu:#c026d3;--mid:#6d4cf0;--gold:#b45309;
 --bg:#f6f9ff;--b1:#f6f9ff;--b2:#e6eefc;--hd:rgba(246,249,255,.85);--hbd:rgba(37,99,235,.16);
 --ink:#0b1b3a;--txt:#33476a;--mute:#5b6b86;--card:#fff;--bd:#dde6f4;--cardsh:0 1px 2px rgba(15,30,70,.05),0 14px 34px -22px rgba(15,30,70,.35);
@@ -135,6 +140,11 @@ input:focus,textarea:focus{border-color:var(--cy);box-shadow:0 0 0 3px var(--rin
 button.btn.p{width:100%;margin:0;padding:15px;border-radius:10px;border:0;color:#fff;background:linear-gradient(90deg,var(--f1),var(--f2))}
 footer{text-align:center;padding:36px 0 56px;border-top:1px solid var(--bd);color:var(--mute);font-size:14px;background:var(--bg)}
 footer p{margin:4px 0}
+h1,h2,h3,h4,.nav a,.btn,.tg,label,.ct b{font-family:var(--fh)}
+body{-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+p,li{text-wrap:pretty}h1,h2,h3{text-wrap:balance}
+::selection{background:var(--cy);color:var(--onp)}
+.nav a.act{color:var(--cy)}.nav a.act::after{transform:scaleX(1)}
 .tf *{transition:background-color .4s,color .4s,border-color .4s,box-shadow .4s!important}
 .hr{display:flex;gap:10px;align-items:center}.mb{display:none}
 .mb .bars{display:grid;gap:4px}.mb i{display:block;width:18px;height:2px;border-radius:2px;background:currentColor;transition:transform .3s,opacity .2s}
@@ -202,7 +212,7 @@ footer{padding:28px 0 40px}
 <h1 class="a" style="animation-delay:.2s">&lt;Zahoor Ahmed/&gt;</h1>
 <p class="role a" style="animation-delay:.4s"><span class="kw">const</span> <span class="rn">role</span> <span class="eq">=</span><span class="str">'<span id="tw">Software Engineer</span>'</span><span class="cur"></span></p>
 <p class="lead a" style="animation-delay:.6s">Passionate about building apps and data-driven, intelligent systems<br class="bk"> Fresh Software Engineering graduate, keen on research and innovation</p>
-<div class="a" style="animation-delay:.8s"><a class="btn p" href="https://drive.google.com/file/d/1eWeSIlZPjlu8p-q5nn1_ZVrrpJrRZrvC/view?usp=sharing" target="_blank" rel="noopener">Download My CV</a><a class="btn o" href="#projects">View Projects</a>
+<div class="a" style="animation-delay:.8s"><a class="btn o" href="#projects">View Projects</a>
 <div class="soc"><a class="ib" href="https://github.com/ZahoorAhmed008" target="_blank" rel="noopener" aria-label="GitHub"><svg class="i"><use href="#gh"/></svg></a><a class="ib" href="https://www.linkedin.com/in/zahoor-ahmed-410944232/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg class="i"><use href="#li"/></svg></a><a class="ib" href="mailto:za0389188@gmail.com" aria-label="Email"><svg class="s"><use href="#ml"/></svg></a></div></div>
 </div><span class="mouse" aria-hidden="true"></span></div>
 
@@ -280,6 +290,8 @@ addEventListener("scroll",sc,{passive:true});sc();
 var cf=document.getElementById("cf"),sb=cf.querySelector("button"),st=document.createElement("p");st.setAttribute("role","status");st.style.cssText="margin:14px 0 0;font-size:14px;min-height:1.4em";cf.appendChild(st);
 cf.addEventListener("submit",function(ev){ev.preventDefault();var a=document.getElementById("n").value,b=document.getElementById("e").value,c=document.getElementById("m").value;sb.disabled=true;sb.textContent="Sending...";st.style.color="#9aa7b8";st.textContent="";
 fetch("https://formsubmit.co/ajax/za0389188@gmail.com",{method:"POST",headers:{"Content-Type":"application/json","Accept":"application/json"},body:JSON.stringify({name:a,email:b,message:c,_subject:"Portfolio message from "+a,_template:"table",_captcha:"false"})}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(){st.style.color="#4ade80";st.textContent="Message sent. Thank you, I will reply soon.";cf.reset()}).catch(function(){st.style.color="#ffc107";st.textContent="Could not send directly, opening your email app instead.";location.href="mailto:za0389188@gmail.com?subject="+encodeURIComponent("Portfolio message from "+a)+"&body="+encodeURIComponent(c+"%0A%0A"+a+" ("+b+")")}).then(function(){sb.disabled=false;sb.textContent="Send Message"})});
+var lk={};document.querySelectorAll(".nav a").forEach(function(a){lk[a.getAttribute("href").slice(1)]=a});
+if("IntersectionObserver" in window){var so=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){Object.keys(lk).forEach(function(k){lk[k].classList.toggle("act",k===e.target.id)})}})},{rootMargin:"-45% 0px -50% 0px"});Object.keys(lk).forEach(function(k){var s=document.getElementById(k);if(s)so.observe(s)})}
 var mb=document.getElementById("mb"),nv=document.getElementById("nav");
 function cm(){nv.classList.remove("open");mb.setAttribute("aria-expanded","false");mb.setAttribute("aria-label","Open menu")}
 mb.addEventListener("click",function(e){e.stopPropagation();var o=nv.classList.toggle("open");mb.setAttribute("aria-expanded",String(o));mb.setAttribute("aria-label",o?"Close menu":"Open menu")});
